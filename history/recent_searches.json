@@ -1,0 +1,20 @@
+[
+    {
+        "Country": "Australia",
+        "Amount": "10000",
+        "From": "AUD",
+        "To": "INR",
+        "Output": " Output : 657176",
+        "Date": "24 Wed 2026",
+        "Time": "02 28 13"
+    },
+    {
+        "Country": "New Zealand",
+        "Amount": "343443",
+        "From": "INR",
+        "To": "CHF",
+        "Output": " Output : 2935.53",
+        "Date": "24 Wed 2026",
+        "Time": "02 28 58"
+    }
+]
