@@ -3,6 +3,9 @@ import os
 from dotenv import load_dotenv
 
 load_dotenv()
+
+""" Weather api link : https://www.weatherapi.com/"""
+
 weather_key = os.getenv("WEATHER_API_KEY")
 
 APIKey = weather_key

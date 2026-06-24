@@ -1,5 +1,7 @@
 import requests
 
+""" Frankfurter is totally free and it doesnt have an api, 
+instead you can go to its documentation , link : https://frankfurter.dev/ """
 
 class CurrencyAPI :
 
